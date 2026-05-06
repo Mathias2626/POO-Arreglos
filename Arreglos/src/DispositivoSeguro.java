@@ -4,6 +4,9 @@ public class DispositivoSeguro {
     private int nivelRiesgo;
     private boolean activo;
 
+    public DispositivoSeguro() {
+    }
+
     public DispositivoSeguro(String nombre, String direccionIP, int nivelRiesgo, boolean activo) {
         this.nombre = nombre;
         this.DireccionIP = direccionIP;
